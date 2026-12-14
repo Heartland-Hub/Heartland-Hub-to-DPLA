@@ -6,7 +6,8 @@ from glob import glob
 from datetime import datetime, timedelta
 import os
 import institutions
-from iso639 import languages
+import re
+import pycountry
 from urllib.parse import urlparse
 import progressbar
 import boto3
@@ -157,49 +158,28 @@ def get_metadata(field, metadata):
 
 
 def parse_language(language_list):
+    terms = []
+    for item in language_list:
+        parts = [p.strip() for p in re.split(r"[/,;]", item)]
+        if len(parts) == 1:
+            terms.append(parts[0])
+        else:
+            for part in parts:
+                if part not in terms:
+                    terms.append(part)
+
     outlist = []
-    delimiters = ['/', ',', ';']
-    ll = []
-    delimited = False
-    for language in language_list:
-        for d in delimiters:
-            if d not in language:
-                continue
-            delimited = True
-            for l in language.split(d):
-                if l.strip() not in ll:
-                    ll.append(l.strip())
-        if not delimited:
-            ll.append(language.strip())
-        delimited = False
-    language_list = ll
-    for language in language_list:
-        language_found = False
-        codes = ['name', 'part3', 'part2b', 'part2t', 'part1']
-        for code in codes:
-            if code == 'name':
-                language = language.capitalize()
-            else:
-                language = language.lower()
-            try:
-                if code == 'name':
-                    lng = languages.get(name=language)
-                elif code == 'part3':
-                    lng = languages.get(part3=language)
-                elif code == 'part2b':
-                    lng = languages.get(part2b=language)
-                elif code == 'part2t':
-                    lng = languages.get(part2t=language)
-                elif code == 'part1':
-                    lng = languages.get(part1=language)
-                outlist.append({f"iso639_3": lng.part3, "name": lng.name})
-                language_found = True
+    for term in terms:
+        if not term:
+            continue
+        # name, ISO 639-3 / 639-2T, ISO 639-2B, ISO 639-1
+        for field in ("name", "alpha_3", "bibliographic", "alpha_2"):
+            lng = pycountry.languages.get(**{field: term})
+            if lng is not None:
+                outlist.append({"iso639_3": lng.alpha_3, "name": lng.name})
                 break
-            except (KeyError, SyntaxError) as e:
-                continue
 
     return outlist
-
 
 def parse_date(datestr):
     """
