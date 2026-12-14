@@ -2,7 +2,7 @@ beautifulsoup4
 certifi
 chardet
 idna
-iso-639
+pycountry
 numpy
 # pandas==1.2.4
 pandas
