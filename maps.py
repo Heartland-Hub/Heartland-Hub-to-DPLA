@@ -138,6 +138,6 @@ def isu(metadata):
         if identifier[0:21] == 'https://n2t.net/ark:/':
             url = identifier
             break
-        if '\/thumbs\/' in identifier:
+        if r'\/thumbs\/' in identifier:
             thumbnail = identifier
     return url, thumbnail, ""
