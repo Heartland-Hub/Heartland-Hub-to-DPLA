@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: ["3.8"]
+        python-version: ["3.12"]
     steps:
     - name: checkout
       uses: actions/checkout@v3
@@ -38,7 +38,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
      matrix:
-       python-version: [ "3.8" ]
+       python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -67,7 +67,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -96,7 +96,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -130,7 +130,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -164,7 +164,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v4
@@ -193,7 +193,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
      matrix:
-       python-version: [ "3.8" ]
+       python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -222,7 +222,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -251,7 +251,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -285,7 +285,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -314,7 +314,7 @@ jobs:
 #    runs-on: ubuntu-latest
 #    strategy:
 #      matrix:
-#        python-version: [ "3.8" ]
+#        python-version: ["3.12"]
 #    steps:
 #      - name: checkout
 #        uses: actions/checkout@v3
@@ -343,7 +343,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -372,7 +372,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -401,7 +401,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -435,7 +435,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -464,7 +464,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -498,7 +498,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -527,7 +527,7 @@ jobs:
    runs-on: ubuntu-latest
    strategy:
      matrix:
-       python-version: [ "3.8" ]
+       python-version: ["3.12"]
    steps:
      - uses: actions/checkout@v3
      - name: Set up Python ${{ matrix.python-version }}
@@ -558,7 +558,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -587,7 +587,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -621,7 +621,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -655,7 +655,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -689,7 +689,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -723,7 +723,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -752,7 +752,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -781,7 +781,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -810,7 +810,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -839,7 +839,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -868,7 +868,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -897,7 +897,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -926,7 +926,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -955,7 +955,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -984,7 +984,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1013,7 +1013,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1042,7 +1042,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1071,7 +1071,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1100,7 +1100,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1129,7 +1129,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1158,7 +1158,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1187,7 +1187,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1216,7 +1216,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1245,7 +1245,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1274,7 +1274,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1303,7 +1303,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1332,7 +1332,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1361,7 +1361,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1390,7 +1390,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1419,7 +1419,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1448,7 +1448,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1477,7 +1477,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1506,7 +1506,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1535,7 +1535,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1564,7 +1564,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1593,7 +1593,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1622,7 +1622,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1651,7 +1651,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1680,7 +1680,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1709,7 +1709,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1738,7 +1738,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1767,7 +1767,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1796,7 +1796,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1825,7 +1825,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1854,7 +1854,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1883,7 +1883,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1912,7 +1912,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1941,7 +1941,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1970,7 +1970,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -1999,7 +1999,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -2028,7 +2028,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -2057,7 +2057,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -2086,7 +2086,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -2115,7 +2115,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -2144,7 +2144,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -2173,7 +2173,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -2202,7 +2202,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -2231,7 +2231,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
@@ -2260,7 +2260,7 @@ jobs:
 #    runs-on: ubuntu-latest
 #    strategy:
 #      matrix:
-#        python-version: [ "3.8" ]
+#        python-version: ["3.12"]
 #    steps:
 #      - name: checkout
 #        uses: actions/checkout@v3
@@ -2289,7 +2289,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: [ "3.8" ]
+        python-version: ["3.12"]
     steps:
       - name: checkout
         uses: actions/checkout@v3
