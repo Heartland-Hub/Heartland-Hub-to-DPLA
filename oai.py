@@ -103,7 +103,7 @@ class OAI:
         return soup
 
     def get_metadata_prefixes(self):
-      if self.id == 'mhm':
+      if self.id in ['mhm','uiowa']:
           metadata_prefixes = ['oai_dc']
       else:
         verb = "ListMetadataFormats"
@@ -219,8 +219,8 @@ class OAI:
         else:
             url = self.url
 
-        if self.id == 'mhm':
-            # Missouri History Museum provides a data dump feed instead of an OAI feed        
+        if self.id in ['mhm','uiowa']:
+            # Missouri History Museum and University of Iowa provide a data dump feed instead of an OAI feed        
             # data = requests.get(url, params=params, headers=headers, **self.requests_kwargs).json()
             data = requests.get(url, params=params, headers=headers, **self.requests_kwargs)
             print(f"HTTP Status Code: {data.status_code}")
