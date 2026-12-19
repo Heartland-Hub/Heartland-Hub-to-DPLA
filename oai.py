@@ -267,7 +267,10 @@ class OAI:
                 print("\nServer error. Waiting 5 seconds and trying request again.")
                 print(res.status_code)
                 time.sleep(5)
-                if server_errors == 5:
+                if self.id == 'sgcl' and server_errors == 20: # SGCL seems to throw random servers and then recover a lot
+                    print("\nFeed has returned a server error 20 times. Stopping crawl.")
+                    break
+                elif self.id != 'sgcl' and server_errors == 5:
                     print("\nFeed has returned a server error 5 times. Stopping crawl.")
                     break
                 continue
